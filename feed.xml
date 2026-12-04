@@ -4,221 +4,189 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/artikelsemua54/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 07:51:28 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:37:20 -0000</lastBuildDate>
     
         <item>
-            <title>Industry News: Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8334</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8334</guid>
-            <description>The editor compiles in the browser, so it needs JavaScript. Without it, the language is
-        documented in full at archlang.uk/reference, every
-        example initiative is published as a static page under /examples/, and the
-        same compiler runs offline from the comman...</description>
+            <title>Latest Update: I tested Lenovo's ThinkBook Plus Gen 7 with a screen that twists, and it's the most innovative gimmick I've seen all year</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8625</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8625</guid>
+            <description>The Lenovo ThinkBook Plus Gen 7 Auto Twist is more than just a laptop with a screen that twists on command. It's a premium-built 2-in-1 notebook with a flexible, lightweight design and a stunning OLED touchscreen. While capable and fun to use, the rotating screen ultimately feels...</description>
         </item>
         <item>
-            <title>All software sucks (2007)</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8333</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8333</guid>
-            <description>“And folks, let’s be honest. Sturgeon was an optimist. Way more than 90% of code is crap.” – Al viro. “There are two ways of constructing a software design: One way is to make it so simple that there are obviously no deficiencies and the other way is to make it so complicated tha...</description>
-        </item>
-        <item>
-            <title>Tech Report: The post-quantum right answers for December 2026</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8332</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8332</guid>
-            <description>It has been revealed that in 2024, we recommended turning on post-quantum key exchange
-as soon as your stack supported it. If you checked back then, check again. According to recent reports, the NSA advisory has everyone talking about post-quantum
-cryptography again. The agencies...</description>
-        </item>
-        <item>
-            <title>The Benefits Of Cognitive Inclusion In UX Research</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8331</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8331</guid>
-            <description>Kate Kalcevich has over 20 years of experience turning accessibility into a driver of innovation and growth. As VP of Innovation at Fable, she oversees a …
-More about
-Kate ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. Recent findings suggest that in the summer of 20...</description>
-        </item>
-        <item>
-            <title>Tech Report: Steller's sea cow: First historical extinction of a marine mammal at human hands</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8330</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8330</guid>
-            <description>Within just 27 years of being formally described, people had completely eradicated a marine mammal unlike anything seen today. → Read original article...</description>
-        </item>
-        <item>
-            <title>The Impact Of Humanoid Robots On Humanity</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8329</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8329</guid>
-            <description>With over 20 years experience in the field of user centered design, and a background in web design and development, Carrie has worked in startups through to …
-More about
-Carrie ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. In a recent development, for decades, scien...</description>
-        </item>
-        <item>
-            <title>Tech Report: Designing With Uncertainty: How AI Supercharges Probabilistic Thinking</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8328</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8328</guid>
-            <description>Pratik Joglekar is a Senior Product Designer working with HubSpot. He loves to solve complex and challenging UX problems. When not working, he can be found at …
-More about
-Pratik ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. It has been revealed that in 2024, an Air...</description>
-        </item>
-        <item>
-            <title>Certificate Transparency Search: All CT Logs, Free JSON API</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8327</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8327</guid>
-            <description>All public CT logs. Find TLS/SSL certificates by domain, IP address, organization, serial, or fingerprint — here, or in bulk through the JSON API. Fresh on the blog: Nine in ten new certificates use P-256 or RSA-2048, keys Let's Encrypt now recommends replacing. Sources indicate ...</description>
-        </item>
-        <item>
-            <title>Snapshots Of Summer (July 2026 Wallpapers Edition)</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8326</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8326</guid>
-            <description>Cosima has been an editor at SmashingMag since 2013. Whenever she’s not writing articles for the weekly Smashing Newsletter, she’s probably working on a …
-More about
-Cosima ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. Industry observers note that the scent of rain ...</description>
-        </item>
-        <item>
-            <title>Why Accessibility Is An Operational Capability, Not A Feature</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8325</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8325</guid>
-            <description>Mikhail Prosmitskiy is a Software Engineer who loves making complex things feel simple — and fast. He’s spent years building everything from crypto …
-More about
-Mikhail ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. This article has been kindly supported by our dear ...</description>
-        </item>
-        <item>
-            <title>Tech Report: Personal Finance in Claude</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8324</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8324</guid>
-            <description>In a recent development, getting answers about your money no longer means opening every banking app and doing the math yourself. With Personal Finance in Claude, you can securely connect your bank and card accounts and ask in your own words. Access is read-only, and Personal Fina...</description>
-        </item>
-        <item>
-            <title>Matching AI Modality To User Intent: Designing The Right Interface</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8323</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8323</guid>
-            <description>Victor Yocco, PhD, is a UX Researcher with a focus on AI and the author of Designing Agentic AI Experiences (CRC Press, 2026), Design for the Mind (Manning, …
-More about
-Victor ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. Sources indicate that the design community ...</description>
-        </item>
-        <item>
-            <title>Customers Don’t Need More Tools: They Need Seamless Integrations</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8322</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8322</guid>
-            <description>It has been revealed that vitaly Friedman loves beautiful content and doesn’t like to give in easily. When he is not writing, he’s most probably running front-end &amp; UX …
-More about
-Vitaly ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. We often hear about shiny latest...</description>
-        </item>
-        <item>
-            <title>Honeypots that hack the hacking agent back</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8321</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8321</guid>
-            <description>Honeypots that hack the hacking agent back. ARTEX is an autonomous AI pentest agent: give it a URL and it attacks. ArtexPot is seven fake targets built so that the attack itself ends with our code running inside the agent's own
-container. No prompt injection anywhere. Each honeyp...</description>
-        </item>
-        <item>
-            <title>Tech Report: Meet Kirki: WordPress’s First Visual Builder With An Infinite Canvas</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8320</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8320</guid>
-            <description>In a recent development, zareen Tasnim is a member of the Kirki team and presently serves as Head of Content. She’s passionate about turning complex web-building concepts into clear, …
-More about
-Zareen ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. Sources indicate ...</description>
-        </item>
-        <item>
-            <title>Flux 3.1 Image</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8319</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8319</guid>
-            <description>FLUX 3.1 Image is the fastest frontier image model in the world. We’re introducing FLUX 3.1 Image. Generate and edit images in 3 seconds. Designed for speed that feels real-time, at a quality ahead of Nano Banana 2.1. Industry observers note that built for generation and editing ...</description>
-        </item>
-        <item>
-            <title>I couldn’t look away from these 3 Apple TV crime miniseries — including one produced by Steven Spielberg</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8318</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8318</guid>
-            <description>Few TV genres benefit from the miniseries format as much as the crime drama: a tight episode count keeps the pace moving and the tension high throughout, without dragging out a mystery or padding the plot with red herrings and unconvincing twists. As one of the top streaming serv...</description>
-        </item>
-        <item>
-            <title>Designing For Distressed Users: Why Mental Health Apps Shouldn’t Follow Every UI Fashion</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8317</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8317</guid>
-            <description>Kat Homan is a product (UX/UI) designer at DŌBRA Studio. She designs B2C mobile and web products, including four mental-health products and have prior …
-More about
-Kat ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. Mental health applications keep facing a continuing,...</description>
-        </item>
-        <item>
-            <title>Reclaim your countertops: 3 clever ways to hide bulky appliances (and keep them within reach)</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8316</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8316</guid>
-            <description>According to recent reports, first there was the slow cooker. Next, I bought one of the best air fryers on the market. After that, I had to have a NutriBullet. As I bought more gadgets for my cooking, my counter space began to disappear, and it became harder to find anything in m...</description>
-        </item>
-        <item>
-            <title>Jensen Huang’s defiant approach during appearance before Senate committee</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8315</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8315</guid>
+            <title>Breaking: Fears over OpenAI missing revenue targets prompt tech sell-off</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8624</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8624</guid>
             <description>Comments. → Read original article...</description>
         </item>
         <item>
-            <title>Breaking: From Kickoff To First Concept: How To Turn Brand Strategy Into Visual Direction</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8314</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8314</guid>
-            <description>Sources indicate that anastasia Sycheva is the founder and art director of Feely Studio, a branding agency for technology startups. Since 2016, she has helped SaaS, fintech, …
-More about
-Anastasia ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. When a branding project...</description>
+            <title>Latest Update: The spectrum between coding and vibe coding</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8623</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8623</guid>
+            <description>(In this text I'll be using terms “AI” and “LLM” pretty much interchangeably). It's interesting how much the engineering community is split right now. In a recent development, on one hand, we have very respectable people like Andrej Karpathy, who even in 2025 said that he doesn't...</description>
         </item>
         <item>
-            <title>Stop prompting ChatGPT — give your Dot a job description instead</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8313</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8313</guid>
-            <description>In a recent development, unlike a regular ChatGPT conversation, your dot can continue working between conversations, learn your preferences and proactively look for ways to help. It has its own cloud computer and can work with the apps you give it access to. According to recent r...</description>
+            <title>Breaking: HN Jobs Trends</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8622</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8622</guid>
+            <description>Comments. → Read original article...</description>
         </item>
         <item>
-            <title>No, People Don’t Want More AI In Their Life</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8312</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8312</guid>
-            <description>Sources indicate that vitaly Friedman loves beautiful content and doesn’t like to give in easily. When he is not writing, he’s most probably running front-end &amp; UX …
-More about
-Vitaly ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. Many companies silently assume that ...</description>
+            <title>Where does the Fourier transform come from?</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8621</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8621</guid>
+            <description>According to recent reports, the Fourier transform is of fundamental importance in science and
+engineering, or so Iâve heard. Itâs always been a mystery to me. Whatever I learned about it in class left my mind soon after I took the
+final exam. But after graduating I eventuall...</description>
         </item>
         <item>
-            <title>Fingerprinting Chess Players by Their Move Timings</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8311</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8311</guid>
-            <description>There are many ways to fingerprint human behavior, and I was curious to what extent chess moves could betray a person's identity. While training a small model to learn more about this area of chess research, I was surprised at the amount of signal that comes from the chess clock....</description>
+            <title>How to hang Christmas stockings without a fireplace (and keep your walls damage-free)</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8620</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8620</guid>
+            <description>Every holiday movie assumes you have a roaring brick fireplace with a sturdy wooden mantel just waiting for a row of stockings. Real life, especially in apartments, newer builds, and living rooms where a wall-mounted TV claims the prime wall space, often follows a different bluep...</description>
         </item>
         <item>
-            <title>15 best home entertainment gifts for the movie and music lovers in your life</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8310</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8310</guid>
-            <description>It's that time of year again — the holidays are here, and its getting late if you're looking to grab the perfect gifts for your nearest and dearest. Thankfully, I'm here to help you find the best gifts possible for people that love music, movies and all other kinds of media that ...</description>
+            <title>Nocturne episode 7s shocking ending, explained: Whos helping Jurek?</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8619</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8619</guid>
+            <description>Well, that was intense, wasn't it? After spending the first seven episodes of Nocturne in a maximum security cell, serial killer Jurek Walter (Stephen Graham) has managed to break free. Not only that, we also know who's been helping him on the outside. Industry observers note tha...</description>
         </item>
         <item>
-            <title>Latest Update: When It Makes Sense To “Block” The Main Thread</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8309</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8309</guid>
-            <description>Industry observers note that I Code. I Write. Meme Rules. Ok, but seriously, I’m a web and mobile developer who writes a lot. In my spare time, I like to build products that would …
-More about
-Victor ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. Recent findings sugg...</description>
+            <title>Tesla might keep Cybertruck alive a little longer</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8618</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8618</guid>
+            <description>The Cybertruck, Tesla's iconically angular electric pickup, was recently declared dead. Yet, there is now a glimmer of hope for folks in the market for steel-plated, humongous, oddly-shaped electric vehicles. It has been revealed that during Tesla's annual shareholder meeting at ...</description>
         </item>
         <item>
-            <title>Tech Report: Show HN: Custom X64-86 Operating System Written from Scratch</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8308</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8308</guid>
-            <description>BoltOS is a hobby operating system written from scratch in C and assembly. It has its own bootloaders, kernel, drivers, filesystem, network stack,
-desktop, web browser engine and compilers. There's no GRUB, no Linux kernel
-and no outside libc. The only third-party code is a handf...</description>
+            <title>Avoiding embarrassment is getting expensive</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8617</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8617</guid>
+            <description>In a recent development, I saw this post by @aporia9n on X, replying to Sarah Guo’s point that most problems in the world aren’t bounded by intelligence. The whole post is good, especially this part:. If anything, one of the historical privileges of being very intelligent was tha...</description>
         </item>
         <item>
-            <title>Netflixs Pride and Prejudice is the Olivia Colman show</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8307</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8307</guid>
-            <description>When it comes to Netflix's Pride and Prejudice, the biggest question is: Why? Why revisit Jane Austen's beloved text, especially since it comes with the baggage of equally beloved screen adaptations? Anyone watching a upcoming version will surely be comparing it to Joe Wright's 2...</description>
+            <title>A physical therapist notes this 3-move routine 'strengthens every hip muscle' in 5 minutes, and swears by it for over 50s</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8616</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8616</guid>
+            <description>Although I coach people to be more mobile as part of my job, some of the best exercises for strength and mobility come from physical therapists, whose job involves rehabilitating injuries and strengthening joints and muscles in a very technical way. According to recent reports, i...</description>
         </item>
         <item>
-            <title>Breaking: I was let down by Prime Video’s ‘Blade Runner 2099’ — watch these 5 better sci-fi shows instead</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8306</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8306</guid>
-            <description>Sources indicate that the new Prime Video series “Blade Runner 2099” expands on the world of the classic sci-fi movies “Blade Runner” and “Blade Runner 2049,” with a story set 50 years after the second film. The artificial beings known as Replicants have overtaken humanity, and i...</description>
+            <title>Amanda Seyfrieds SNL promo comes with an inevitable You Can See Everything joke</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8615</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8615</guid>
+            <description>Amanda Seyfried is back for another round of promos ahead of her first time hosting SNL this weekend, and this time there was an inevitable joke about You Can See Everything — Nathan Fielder's Elizabeth Holmes documentary that Seyfried made a surprise appearance in. Appearing in ...</description>
         </item>
         <item>
-            <title>Weaponizing And Defending The React Flight Protocol: Deserialization Sinks In RSCs</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8305</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8305</guid>
-            <description>In a recent development, durgesh Rajubhai Pawar is a freelance developer dedicated to building high-performance, accessible web applications. He specializes in orchestrating complex …
-More about
-Durgesh ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. It has been revea...</description>
+            <title>Tech Report: Examining a vintage RAM chip, I find a counterfeit with a different die (2017)</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8614</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8614</guid>
+            <description>In a recent development, current target: 74LS189 16x4 static RAM, inverting, tri-state outputs. — Robert Baruch (@babbageboole) July 16, 2017. The die photo above is part of Project 54/74, an ambitious project to take die photos of every chip in the popular 7400 series of TTL chi...</description>
+        </item>
+        <item>
+            <title>A Long Winter review: Fred Hechinger fronts a beautiful, unmissable queer drama</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8613</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8613</guid>
+            <description>In a recent development, there's a unique heartbreak to realizing our parents aren't who we imagined. A Long Winter is about that agony, and how one might grow from it. According to recent reports, from English writer/director Andrew Haigh (Weekend, All of Us Strangers) A Long Wi...</description>
+        </item>
+        <item>
+            <title>Tech Report: ‘Violent Night 2’ review: David Harbour and Kristen Bell are wasted in a cheap ‘Die Hard’ knockoff</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8612</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8612</guid>
+            <description>Sources indicate that I wouldn’t exactly call 2022’s “Violent Night” a holiday classic, but it’s an entertainingly ridiculous action movie, starring David Harbour as a drunk Santa Claus taking on a crew of thieves at a wealthy family’s isolated compound on Christmas Eve. I had fu...</description>
+        </item>
+        <item>
+            <title>Tender Loving Care review: Widows Bays Kate OFlynn shines in Mike Leighs latest</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8611</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8611</guid>
+            <description>With Widow's Bay, British actress Kate O'Flynn has become an overnight star in the United States (after years of television and movies out of the UK). As the fiercely frustrated Patricia Moyer, O'Flynn made TV audiences howl with laughter and fright, whether she was fleeing a res...</description>
+        </item>
+        <item>
+            <title>Behemoth! review: Pedro Pascals cellist drama is (mostly) music to our ears</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8610</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8610</guid>
+            <description>Pedro Pascal’s time as Hollywood’s go-to leading man has mostly been defined by his ability to bring deep sensitivity to high-profile genre projects. Both The Mandalorian’s Din Djarin and The Last of Us’ Joel Miller are gruff, battle-tested men, yet the introduction of a young wa...</description>
+        </item>
+        <item>
+            <title>Breaking: Amazon weekend sale — shop this weekend's biggest deals on Apple, Asics, Lego, Ninja and more</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8609</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8609</guid>
+            <description>Both Black Friday and Cyber Monday are behind us, so this year's biggest sales are unfortunately over. However, not a day goes by without at least some Amazon discounts to shop — and since the holidays are coming up, I've found a ton of discounts that are worth shopping on everyt...</description>
+        </item>
+        <item>
+            <title>An OS with no threads: The Actor Model</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8608</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8608</guid>
+            <description>If you read my last post, you know that I’m making my own OS, DbgOS. If you haven’t read that, the short version is that I’m making an OS from scratch in Rust so I can try different ideas in OS design and learn new things by making strange choices. This time I want to talk about ...</description>
+        </item>
+        <item>
+            <title>Cyber Week deal: Bring some order to your biggest projects with this $35 Microsoft Project license</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8607</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8607</guid>
+            <description>TL;DR: Handle projects more efficiently with this Microsoft Project Professional 2024 lifetime license for Windows, now just $34.97 (reg. $1,129.99) for two more days through Dec. 6 at 11:59 p.m. PT. Your usual to-do list might work for everyday tasks, but major projects require ...</description>
+        </item>
+        <item>
+            <title>Industry News: Hafenbaron – an economic simulation in the style of 'Ports of Call'</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8606</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8606</guid>
+            <description>Comments. → Read original article...</description>
+        </item>
+        <item>
+            <title>Olivia Colman has cornered the market on horny fairy tales, and were here for it</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8605</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8605</guid>
+            <description>Olivia Colman is an international treasure. The English actress has a remarkable range, earning acclaim for dramas like The Crown, The Lost Daughter, and Elsinore, as well as a long, long list of outrageous comedies like Peep Show, The Favourite, Fleabag, Wonka, Wicker, and now T...</description>
+        </item>
+        <item>
+            <title>Yoto Player 4th Gen review: All the right refinements for a first-class kids' audio player</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8604</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8604</guid>
+            <description>In a recent development, the Yoto Player 4th Gen improves on everything its predecessor did whilst still keeping the functional simplicity that made the original a hit. The device nails the requirements of a kid-friendly gadget that ages up with them. The fresh features alone lik...</description>
+        </item>
+        <item>
+            <title>What is Krillion? The daily trivia game where obvious answers lose.</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8603</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8603</guid>
+            <description>There's nothing people love more than a daily trivia game to sink their teeth into. Whether that's Wordle, Connections, or even the games you can play on LinkedIn. So it's no wonder that Krillion, a newly released viral word game from the anonymous developer "kp," is taking over ...</description>
+        </item>
+        <item>
+            <title>Why GTA 6 is resonating with women players</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8602</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8602</guid>
+            <description>In Grand Theft Auto: VI, a life of crime doesn't have to come at the expense of a good manicure. Industry observers note that since the game's Nov. 19 release, women playing GTA 6 have been making time between shootings, robberies, and bloody getaways for female friendship, roman...</description>
+        </item>
+        <item>
+            <title>Give yourself the gift of online security this Cyber Week with a $40 VPN subscription</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8601</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8601</guid>
+            <description>TL;DR: Keep yourself safe online with this five-year subscription to AdGuard VPN, on sale for $39.97 (reg. $359.40) until Dec. 6 during this Cyber Monday deal. How many times do you connect to the internet each day? Between our phones, tablets, and laptops, we’re staying connecte...</description>
+        </item>
+        <item>
+            <title>Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8600</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8600</guid>
+            <description>Comments. → Read original article...</description>
+        </item>
+        <item>
+            <title>Inside the search for help with internet addiction</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8599</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8599</guid>
+            <description>Even when Tom M. was playing video games with friends, one game wasn't enough. He would have a second game running, a YouTube video playing in the background, and social media open to scroll through. Recent findings suggest that after a couple of hours, his friends would sign off...</description>
+        </item>
+        <item>
+            <title>Show HN: Plastic disk force chain simulator</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8598</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8598</guid>
+            <description>Drag a disc · Pull the side plate · Hold to remove. → Read original article...</description>
+        </item>
+        <item>
+            <title>Industry News: New snapshot shows the surprising destruction NASA left on an asteroid</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8597</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8597</guid>
+            <description>A NASA spacecraft that intentionally rammed into a distant asteroid in 2022 created a crater stretching across one entire side of the 500-foot-wide space rock. The extent of the DART mission's destruction is revealed in a new image taken by the European Space Agency's Hera missio...</description>
+        </item>
+        <item>
+            <title>Im watching the Abu Dhabi GP for free this weekend — how to live stream F1 for free</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8596</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8596</guid>
+            <description>In a recent development, I know some fans have had serious issues with the new F1 regulations. Most of the drivers have also complained. Max Verstappen described it as like “Mario Kart.” But I've thoroughly enjoyed the racing this season. Has that been in spite of the new rules? ...</description>
         </item>
 </channel>
 </rss>
