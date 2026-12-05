@@ -4,189 +4,189 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/artikelsemua54/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 20:37:20 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:06:53 -0000</lastBuildDate>
     
         <item>
-            <title>Latest Update: I tested Lenovo's ThinkBook Plus Gen 7 with a screen that twists, and it's the most innovative gimmick I've seen all year</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8625</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8625</guid>
-            <description>The Lenovo ThinkBook Plus Gen 7 Auto Twist is more than just a laptop with a screen that twists on command. It's a premium-built 2-in-1 notebook with a flexible, lightweight design and a stunning OLED touchscreen. While capable and fun to use, the rotating screen ultimately feels...</description>
-        </item>
-        <item>
-            <title>Breaking: Fears over OpenAI missing revenue targets prompt tech sell-off</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8624</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8624</guid>
+            <title>Industry News: Termite Mounds as Colimits</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8758</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8758</guid>
             <description>Comments. → Read original article...</description>
         </item>
         <item>
-            <title>Latest Update: The spectrum between coding and vibe coding</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8623</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8623</guid>
-            <description>(In this text I'll be using terms “AI” and “LLM” pretty much interchangeably). It's interesting how much the engineering community is split right now. In a recent development, on one hand, we have very respectable people like Andrej Karpathy, who even in 2025 said that he doesn't...</description>
+            <title>Make Me a Million-Bench: a benchmark where AIs build companies in the real world</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8757</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8757</guid>
+            <description>Introducing MMM-Bench, a benchmark where AIs come up with their own business ideas and compete to make the most profit in the real world. We let Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon start 5 businesses each on Pion. Each business was given $1,000 in starting capital a...</description>
         </item>
         <item>
-            <title>Breaking: HN Jobs Trends</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8622</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8622</guid>
+            <title>Rust (game) is being rewritten in C#</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8756</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8756</guid>
+            <description>This month's update brings celebrations for Rust's 13th birthday, as well as Tattoos, Improved Rain, a Tech Tree Reshuffle, Rust Premium, Twitch Rivals, and many bug fixes, optimisations, and quality of life improvements! → Read original article...</description>
+        </item>
+        <item>
+            <title>3 latest to Paramount+ movies to watch this weekend — including a beloved '90s Cinderella story with Drew Barrymore (Dec. 4-6)</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8755</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8755</guid>
+            <description>With Thanksgiving behind us and the holidays moving in, you might be hunting for something to watch in the gaps between shopping runs and family gatherings. Paramount+ is a solid place to look, especially since the platform recently flooded its library with a fresh wave of catalo...</description>
+        </item>
+        <item>
+            <title>Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8754</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8754</guid>
+            <description>At Triplebit we use a custom build of Caddy to add support for a few plugins not included by default, but it is especially relevant today because we now also include support for secp384r1mlkem1024 and secp256r1mlkem768, neither of which Caddy natively exposes as a configuration o...</description>
+        </item>
+        <item>
+            <title>Tech Report: Hackers spent just $200 using AI to steal thousands of Visa and Mastercard payment cards, including CVVs</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8753</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8753</guid>
+            <description>According to recent reports, security researchers uncovered an AI-enabled hacking operation that exposed thousands of credit cards and CVV security codes across multiple countries and more than 20 banks. Surprisingly, the attack reportedly cost less than $250 for AI tools that ar...</description>
+        </item>
+        <item>
+            <title>I just heard from a reliable source that ECC P-256 was broken</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8752</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8752</guid>
             <description>Comments. → Read original article...</description>
         </item>
         <item>
-            <title>Where does the Fourier transform come from?</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8621</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8621</guid>
-            <description>According to recent reports, the Fourier transform is of fundamental importance in science and
-engineering, or so Iâve heard. Itâs always been a mystery to me. Whatever I learned about it in class left my mind soon after I took the
-final exam. But after graduating I eventuall...</description>
+            <title>Boris and Tibo: Silicon Valley Embraces the Franchise Player</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8751</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8751</guid>
+            <description>Industry observers note that anthropic has Boris Cherny, OpenAI has Tibo Sottiaux. Google has Varun Mohan. Grok has Lauren Tan. They’re non-marketing employees who act as a brand, support channel, and media property of the organization and a product. Sources indicate that yesterd...</description>
         </item>
         <item>
-            <title>How to hang Christmas stockings without a fireplace (and keep your walls damage-free)</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8620</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8620</guid>
-            <description>Every holiday movie assumes you have a roaring brick fireplace with a sturdy wooden mantel just waiting for a row of stockings. Real life, especially in apartments, newer builds, and living rooms where a wall-mounted TV claims the prime wall space, often follows a different bluep...</description>
+            <title>Tech Report: My weekend watchlist: 5 best new movies streaming on Netflix, Prime Video, Paramount+ and more this weekend</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8750</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8750</guid>
+            <description>Sources indicate that december is officially here, and if your weekend includes ditching the chilly weather for the couch, this line-up has every mood covered. I've looked through every latest movie on streaming this week to spotlight the ones you won't regret hitting play on. It...</description>
         </item>
         <item>
-            <title>Nocturne episode 7s shocking ending, explained: Whos helping Jurek?</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8619</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8619</guid>
-            <description>Well, that was intense, wasn't it? After spending the first seven episodes of Nocturne in a maximum security cell, serial killer Jurek Walter (Stephen Graham) has managed to break free. Not only that, we also know who's been helping him on the outside. Industry observers note tha...</description>
+            <title>Apple @ Work Podcast: Mount Thor wants to build the Apple cloud</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8749</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8749</guid>
+            <description>Apple @ Work is exclusively brought to you by Mosyle, the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the solutions necessary to seamlessly and automatically deploy, manage &amp; protect Apple devices at work. O...</description>
         </item>
         <item>
-            <title>Tesla might keep Cybertruck alive a little longer</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8618</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8618</guid>
-            <description>The Cybertruck, Tesla's iconically angular electric pickup, was recently declared dead. Yet, there is now a glimmer of hope for folks in the market for steel-plated, humongous, oddly-shaped electric vehicles. It has been revealed that during Tesla's annual shareholder meeting at ...</description>
+            <title>Pipedream Cybersecurity Incident</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8748</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8748</guid>
+            <description>We have contacted all customers with affected credentials. Pipedream connectors remain disabled. No components marked as affected. We have contacted all customers with affected credentials. Pipedream connectors remain disabled. Recent findings suggest that following a cybersecuri...</description>
         </item>
         <item>
-            <title>Avoiding embarrassment is getting expensive</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8617</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8617</guid>
-            <description>In a recent development, I saw this post by @aporia9n on X, replying to Sarah Guo’s point that most problems in the world aren’t bounded by intelligence. The whole post is good, especially this part:. If anything, one of the historical privileges of being very intelligent was tha...</description>
+            <title>Ikea’s Kulturell is a funky Bluetooth speaker with lighting to fit Billy and Kallax cubes</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8747</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8747</guid>
+            <description>IKEA’s affordable home tech range continues to expand with the Kulturell Bluetooth speaker its latest addition. Recent findings suggest that the speaker combines funky looks, a choice of horizontal or vertical orientation, discrete lighting, and a perfect fit for the organization...</description>
         </item>
         <item>
-            <title>A physical therapist notes this 3-move routine 'strengthens every hip muscle' in 5 minutes, and swears by it for over 50s</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8616</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8616</guid>
-            <description>Although I coach people to be more mobile as part of my job, some of the best exercises for strength and mobility come from physical therapists, whose job involves rehabilitating injuries and strengthening joints and muscles in a very technical way. According to recent reports, i...</description>
+            <title>Breaking: I watch TV for a living — and the return of 'Only Murders' is just one of 5 massive fresh shows this week</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8746</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8746</guid>
+            <description>Recent findings suggest that as December rolls along, the weather outside is getting frightful, so consider this your permission to ignore it all for a little while and retreat to the couch. After all, there are more pressing matters than gift-wrapping, like figuring out what to ...</description>
         </item>
         <item>
-            <title>Amanda Seyfrieds SNL promo comes with an inevitable You Can See Everything joke</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8615</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8615</guid>
-            <description>Amanda Seyfried is back for another round of promos ahead of her first time hosting SNL this weekend, and this time there was an inevitable joke about You Can See Everything — Nathan Fielder's Elizabeth Holmes documentary that Seyfried made a surprise appearance in. Appearing in ...</description>
+            <title>Breaking: Apple exploring ways to sell its products through AI agents, per report</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8745</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8745</guid>
+            <description>A upcoming report from Axios this week indicates Apple is “exploring ways to let consumers buy its hardware products directly through AI chat interfaces.”. The report, which cites recent Apple job postings, says Apple is looking for various “agentic experience” and “platform inte...</description>
         </item>
         <item>
-            <title>Tech Report: Examining a vintage RAM chip, I find a counterfeit with a different die (2017)</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8614</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8614</guid>
-            <description>In a recent development, current target: 74LS189 16x4 static RAM, inverting, tri-state outputs. — Robert Baruch (@babbageboole) July 16, 2017. The die photo above is part of Project 54/74, an ambitious project to take die photos of every chip in the popular 7400 series of TTL chi...</description>
+            <title>Amazon's next AI chip is set to use Samsung and SK Hynix HBM memory</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8744</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8744</guid>
+            <description>Samsung has already been shipping HBM4 to customers since February, and it started sampling the faster, higher-capacity HBM4E in May. Now Nafea Bshara, Amazon's vice president of semiconductor design, has told The Korea Economic Daily that the company is in talks with Samsung and...</description>
         </item>
         <item>
-            <title>A Long Winter review: Fred Hechinger fronts a beautiful, unmissable queer drama</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8613</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8613</guid>
-            <description>In a recent development, there's a unique heartbreak to realizing our parents aren't who we imagined. A Long Winter is about that agony, and how one might grow from it. According to recent reports, from English writer/director Andrew Haigh (Weekend, All of Us Strangers) A Long Wi...</description>
+            <title>Tech Report: Apple’s HomeView just got a fresh software upgrade to version 27.2.2</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8743</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8743</guid>
+            <description>Apple has released a new software revision for HomeView users, with version 27.2.2 available now. Here’s how to install it. Apple’s HomeView just received its second post-launch software enhancement, which is available to install now inside the Home app. HomeView 27.2.2 is availa...</description>
         </item>
         <item>
-            <title>Tech Report: ‘Violent Night 2’ review: David Harbour and Kristen Bell are wasted in a cheap ‘Die Hard’ knockoff</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8612</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8612</guid>
-            <description>Sources indicate that I wouldn’t exactly call 2022’s “Violent Night” a holiday classic, but it’s an entertainingly ridiculous action movie, starring David Harbour as a drunk Santa Claus taking on a crew of thieves at a wealthy family’s isolated compound on Christmas Eve. I had fu...</description>
+            <title>I've been testing the fresh Xiaomi Clip earbuds for 2 months and I finally have a verdict on the budget open earbuds</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8742</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8742</guid>
+            <description>The Xiaomi Clip earbuds suit gym-goers or desk workers. They offer comfortable all-day wear, impressive sound quality, and long battery life for workouts. However, there is noticeable sound leakage, poor call quality despite noise-cancelling mics, and a redundant app lacking EQ c...</description>
         </item>
         <item>
-            <title>Tender Loving Care review: Widows Bays Kate OFlynn shines in Mike Leighs latest</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8611</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8611</guid>
-            <description>With Widow's Bay, British actress Kate O'Flynn has become an overnight star in the United States (after years of television and movies out of the UK). As the fiercely frustrated Patricia Moyer, O'Flynn made TV audiences howl with laughter and fright, whether she was fleeing a res...</description>
+            <title>Breaking: iOS 27 gives Apple Mail a convenient upgrade with this new setting</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8741</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8741</guid>
+            <description>iOS 27 adds a variety of upcoming features and fixes for Apple Mail, including a powerful Smart Reply upgrade enabled by a new setting. Two years ago when Apple Intelligence first debuted, one of its launch features was ‘Smart Reply.’ This enabled your iPhone to suggest intellige...</description>
         </item>
         <item>
-            <title>Behemoth! review: Pedro Pascals cellist drama is (mostly) music to our ears</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8610</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8610</guid>
-            <description>Pedro Pascal’s time as Hollywood’s go-to leading man has mostly been defined by his ability to bring deep sensitivity to high-profile genre projects. Both The Mandalorian’s Din Djarin and The Last of Us’ Joel Miller are gruff, battle-tested men, yet the introduction of a young wa...</description>
+            <title>Industry News: Reading Log #5 — It went from 51% to 96%. Here is what that number does not say.</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8740</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8740</guid>
+            <description>Reading Log — a serialized research diary. One system, one gaming GPU, one week of public benchmarks: what broke, what was falsified, and the day it learned to read real paper. Eight episodes, one per day. All numbers are dated and signed with commits in the open repo. First, wha...</description>
         </item>
         <item>
-            <title>Breaking: Amazon weekend sale — shop this weekend's biggest deals on Apple, Asics, Lego, Ninja and more</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8609</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8609</guid>
-            <description>Both Black Friday and Cyber Monday are behind us, so this year's biggest sales are unfortunately over. However, not a day goes by without at least some Amazon discounts to shop — and since the holidays are coming up, I've found a ton of discounts that are worth shopping on everyt...</description>
+            <title>Grok Bot joins ChatGPT and Claude in targeting small business owners</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8739</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8739</guid>
+            <description>Grok Bot is expanding its small business toolkit with connections to apps that handle everything from bookkeeping and payroll to online orders and advertising. In a new announcement, the manufacturer highlights QuickBooks, Google Search Console, Google Analytics, and Google Ads a...</description>
         </item>
         <item>
-            <title>An OS with no threads: The Actor Model</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8608</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8608</guid>
-            <description>If you read my last post, you know that I’m making my own OS, DbgOS. If you haven’t read that, the short version is that I’m making an OS from scratch in Rust so I can try different ideas in OS design and learn new things by making strange choices. This time I want to talk about ...</description>
+            <title>Latest Update: Time trackers that work for Linux developers</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8738</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8738</guid>
+            <description>According to recent reports, the right time tracker for a Linux developer depends on where the work happens. TimeUno cannot track a Linux desktop. It has a headless Linux agent for servers, which tracks AI coding tools you run over SSH, and nothing else on Linux. According to rec...</description>
         </item>
         <item>
-            <title>Cyber Week deal: Bring some order to your biggest projects with this $35 Microsoft Project license</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8607</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8607</guid>
-            <description>TL;DR: Handle projects more efficiently with this Microsoft Project Professional 2024 lifetime license for Windows, now just $34.97 (reg. $1,129.99) for two more days through Dec. 6 at 11:59 p.m. PT. Your usual to-do list might work for everyday tasks, but major projects require ...</description>
+            <title>Latest Update: Apple shares new ad highlighting accessibility features for parents</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8737</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8737</guid>
+            <description>If you thought the frenetic HomeView ad was anxiety-inducing, just wait until you watch Apple’s newly introduced ad, which takes a comedic approach to showcasing its accessibility features amid the everyday chaos of parenting. Watch it below. Recent findings suggest that tomorrow...</description>
         </item>
         <item>
-            <title>Industry News: Hafenbaron – an economic simulation in the style of 'Ports of Call'</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8606</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8606</guid>
-            <description>Comments. → Read original article...</description>
+            <title>"Connection refused" on SSH right after adding your key: fail2ban did it</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8736</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8736</guid>
+            <description>In a recent development, I have done this to myself on a fresh VPS, and I have seen it in other people's setups too. Once you understand the sequence, it takes five minutes to fix and you will not repeat it. The pattern is almost always the same:. Industry observers note that the...</description>
         </item>
         <item>
-            <title>Olivia Colman has cornered the market on horny fairy tales, and were here for it</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8605</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8605</guid>
-            <description>Olivia Colman is an international treasure. The English actress has a remarkable range, earning acclaim for dramas like The Crown, The Lost Daughter, and Elsinore, as well as a long, long list of outrageous comedies like Peep Show, The Favourite, Fleabag, Wonka, Wicker, and now T...</description>
+            <title>Intellectual Debt After Generative AI</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8735</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8735</guid>
+            <description>Who bears the cost when people and institutions stop cultivating real expertise? James O’Sullivan lectures in the School of English and Digital Humanities at University College Cork, where his work explores the intersection of technology and culture. According to recent reports, ...</description>
         </item>
         <item>
-            <title>Yoto Player 4th Gen review: All the right refinements for a first-class kids' audio player</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8604</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8604</guid>
-            <description>In a recent development, the Yoto Player 4th Gen improves on everything its predecessor did whilst still keeping the functional simplicity that made the original a hit. The device nails the requirements of a kid-friendly gadget that ages up with them. The fresh features alone lik...</description>
+            <title>Your second iPhone case is free during OtterBox’s Cyber Week BOGO sale</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8734</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8734</guid>
+            <description>Industry observers note that A phone case is one of those purchases you appreciate most when something goes wrong. A device slides off the couch, slips out of a jacket pocket, or takes a tumble while you’re jogging and you’re thanking your past self for buying yourself a little c...</description>
         </item>
         <item>
-            <title>What is Krillion? The daily trivia game where obvious answers lose.</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8603</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8603</guid>
-            <description>There's nothing people love more than a daily trivia game to sink their teeth into. Whether that's Wordle, Connections, or even the games you can play on LinkedIn. So it's no wonder that Krillion, a newly released viral word game from the anonymous developer "kp," is taking over ...</description>
+            <title>Here's why iPhone 18 production keeps getting delayed</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8733</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8733</guid>
+            <description>Back in late November, a tipster on Weibo noted mass production of the iPhone 18 and iPhone 18e had been pushed back to around New Year's Day. Today the same tipster notes rising memory prices and some decisions by Apple's new CEO, John Ternus, have hit the standard model harder ...</description>
         </item>
         <item>
-            <title>Why GTA 6 is resonating with women players</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8602</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8602</guid>
-            <description>In Grand Theft Auto: VI, a life of crime doesn't have to come at the expense of a good manicure. Industry observers note that since the game's Nov. 19 release, women playing GTA 6 have been making time between shootings, robberies, and bloody getaways for female friendship, roman...</description>
+            <title>Get more data: 2,101 clones, 454 GB, 163 MB of product</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8732</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8732</guid>
+            <description>I noted "get more data". The machine heard "clone everything". 2,101 repos. 454 GB. The durable product: 163 MB. Scaffolding to product: 2,700:1. This is post 3 of 7. 30-second narrated video. The training run died by its own logging — the MLflow sqlite write failed with a flush ...</description>
         </item>
         <item>
-            <title>Give yourself the gift of online security this Cyber Week with a $40 VPN subscription</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8601</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8601</guid>
-            <description>TL;DR: Keep yourself safe online with this five-year subscription to AdGuard VPN, on sale for $39.97 (reg. $359.40) until Dec. 6 during this Cyber Monday deal. How many times do you connect to the internet each day? Between our phones, tablets, and laptops, we’re staying connecte...</description>
+            <title>Breaking: Apple pulls 19 fake Meta Ads Manager apps from the App Store following security investigation</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8731</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8731</guid>
+            <description>Recent findings suggest that after security researcher Hussein Saleh published an investigation detailing how fake Meta Ads Manager apps had slipped past App Review, Apple removed all 19 from the App Store, including two that had appeared as paid advertisements above Meta’s offic...</description>
         </item>
         <item>
-            <title>Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8600</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8600</guid>
-            <description>Comments. → Read original article...</description>
+            <title>💬 Diskusikan Desain Hardware POS Edge Anda</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8730</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8730</guid>
+            <description>💡 Originally published on Bijak Technology Enterprise Journal with full interactive parameter benchmarks. Point of sale (POS) peripheral communication failures and sudden cloud disconnection during peak retail hours represent a major operational risk. When local ISP connections a...</description>
         </item>
         <item>
-            <title>Inside the search for help with internet addiction</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8599</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8599</guid>
-            <description>Even when Tom M. was playing video games with friends, one game wasn't enough. He would have a second game running, a YouTube video playing in the background, and social media open to scroll through. Recent findings suggest that after a couple of hours, his friends would sign off...</description>
-        </item>
-        <item>
-            <title>Show HN: Plastic disk force chain simulator</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8598</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8598</guid>
-            <description>Drag a disc · Pull the side plate · Hold to remove. → Read original article...</description>
-        </item>
-        <item>
-            <title>Industry News: New snapshot shows the surprising destruction NASA left on an asteroid</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8597</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8597</guid>
-            <description>A NASA spacecraft that intentionally rammed into a distant asteroid in 2022 created a crater stretching across one entire side of the 500-foot-wide space rock. The extent of the DART mission's destruction is revealed in a new image taken by the European Space Agency's Hera missio...</description>
-        </item>
-        <item>
-            <title>Im watching the Abu Dhabi GP for free this weekend — how to live stream F1 for free</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8596</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8596</guid>
-            <description>In a recent development, I know some fans have had serious issues with the new F1 regulations. Most of the drivers have also complained. Max Verstappen described it as like “Mario Kart.” But I've thoroughly enjoyed the racing this season. Has that been in spite of the new rules? ...</description>
+            <title>The Demise of Deno</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8729</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8729</guid>
+            <description>Deno will always be a part of me and while the team have moved into Cloudflare,
+this is yet again a time in my life where the best didn't win. The first time, was with Dojo Toolkit. I started contributing to Dojo in the 1.4
+era. It was true that jQuery and MooTools were already p...</description>
         </item>
 </channel>
 </rss>
