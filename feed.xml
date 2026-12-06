@@ -4,194 +4,205 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/artikelsemua54/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 20:13:33 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:55:35 -0000</lastBuildDate>
     
         <item>
-            <title>NSA, NIST, and post-quantum cryptography (2022)</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8928</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8928</guid>
-            <description>Sources indicate that the Black Chamber was founded
-by the U.S. Army and the U.S. State Department in 1919. The Secretary of State terminated funding in 1929,
-famously writing that
-"Gentlemen do not read each other's mail.". The Black Chamber was succeeded by the Signal Intellige...</description>
+            <title>Celestial Navigation</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9040</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9040</guid>
+            <description>Industry observers note that imagine that you are standing at the center of a transparent Earth looking outward at the stars. If you
+      pointed a laser at a star, your ray would draw a straight line that passes through the surface of the
+      Earth at a single point. That poi...</description>
         </item>
         <item>
-            <title>Tech Report: Making cement in seconds just needs a massive microwave</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8927</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8927</guid>
-            <description>It has been revealed that the standard way of making cement involves grinding limestone and clay into powder, feeding it into a huge rotary kiln, and heating it to about 1,450° Celsius by burning fossil fuels. The kiln turns constantly to prevent the contents from welding themsel...</description>
+            <title>Tech Report: Cryptography rumors are getting more specific</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9039</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9039</guid>
+            <description>Over the last couple weeks rumors of cryptographic progress have been getting more specific. At first there were vague posts saying “encryption is broken”, then “RSA and ECC are broken”, and now something more particular and more believable. What I’m hearing now is speculation th...</description>
         </item>
         <item>
-            <title>I asked ChatGPT and Claude to speed up my home Wi-Fi — here's which one actually worked</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8926</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8926</guid>
-            <description>I work from home, so having fast Wi-Fi is crucial. Until recently, whenever my Wi-Fi slowed, I did what most people do: restart the router, move a little closer to it and hope for the best. I rarely ventured into my router’s settings, partly because I don't know which ones are wo...</description>
+            <title>Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9038</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9038</guid>
+            <description>Lean, production-grade Rust A2A (Agent2Agent v1.0) Edge Gateway engineered for low-memory VMs (such as GCP Always Free e2-micro), featuring:. Measured live on mizan-cloud-prod (e2-micro, us-central1, 300 concurrent SendMessage JSON-RPC requests at concurrency=10, full round-trip ...</description>
         </item>
         <item>
-            <title>Website where an animated cat generates your password</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8925</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8925</guid>
-            <description>In a recent development, passwords are created directly on your device with your browser’s built-in cryptographic randomness. The generator makes no API calls and never sends or stores your passwords. Hit “Generate” to watch the cats take over. Shuffle through keyboard walks, por...</description>
-        </item>
-        <item>
-            <title>Latest Update: Netflix is adding 48 movies in December 2026 — here are the 5 with the highest scores on Rotten Tomatoes (all 89% or higher)</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8924</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8924</guid>
-            <description>Netflix’s December 2026 slate has been confirmed, and the streaming service is set to add plenty of movies to its library. At least 48 films will be added to the platform over the course of the month, so you'll have plenty of worthwhile options for your Netflix movie nights over ...</description>
-        </item>
-        <item>
-            <title>California to require businesses to provide customers with human support</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8923</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8923</guid>
+            <title>Tech Report: Science fiction for people who hate science fiction</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9037</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9037</guid>
             <description>Comments. → Read original article...</description>
         </item>
         <item>
-            <title>I turned my old Apple Watch into an ‘iPod’ — and suddenly it feels like 2001 all over again</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8922</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8922</guid>
-            <description>Lately, I’ve been missing my old iPod. Call it nostalgia for a simpler time, when the concept of having hundreds of songs in your pocket was still genuinely mind-blowing. I tried scratching the itch by purchasing a second-hand iPod Shuffle, mostly to have a means of listening to ...</description>
+            <title>Investigating Phantom Memory in Kubernetes</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9036</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9036</guid>
+            <description>Did Kubernetes wake me up in the middle of the night just to lie to me? An investigation. Industry observers note that at three o’clock in the morning, my phone rang. It was a thundering sound, best described as European ambulance. Half-asleep, I groaned, knowing exactly what tha...</description>
         </item>
         <item>
-            <title>A growing number of heists target cargoes of kit for data centres</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8921</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8921</guid>
+            <title>New York court bars Kalshi from offering sports bets to users under 21</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9035</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9035</guid>
             <description>Comments. → Read original article...</description>
         </item>
         <item>
-            <title>Stop using your iPhone on autopilot — 11 incredibly useful features you need to try now</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8920</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8920</guid>
-            <description>You use your iPhone every day, and you probably get a lot from it — but I guarantee there are a few things hiding away in obscure corners of iOS that you haven't tried yet. These practical tools can make a meaningful difference if you know how to build them into your day-to-day u...</description>
+            <title>Time to Replace the Managers with AI?</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9034</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9034</guid>
+            <description>It reads your mail, calendar and business apps, briefs you each morning and does the work. You choose what waits for your yes. ✓ Free for 7 days on every plan. In a recent development, free for 7 days on every proposal, a limited-time offer for a limited number of our first custo...</description>
         </item>
         <item>
-            <title>Latest Update: Exercise may increase muscle size primarily by reducing protein breakdown</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8919</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8919</guid>
-            <description>Comments. → Read original article...</description>
+            <title>Industry News: Does a worm have thoughts? A conversation with biologist Michael Levin</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9033</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9033</guid>
+            <description>Intelligent life goes a lot deeper than we knew. A mind-exploding conversation with biologist Michael Levin. According to recent reports, intelligent life goes a lot deeper than we knew. A mind-exploding conversation with biologist Michael Levin. Four centuries ago, before your g...</description>
         </item>
         <item>
-            <title>Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8918</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8918</guid>
-            <description>Update (2026-12-05): Bruce Schneier has weighed in. He reads the NSA guidance as a break of elliptic curve systems, “almost certainly not a break that exposes operational systems.” He doesn’t think the panic is warranted, but indicates “this seems real and important.” He has sinc...</description>
+            <title>A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9032</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9032</guid>
+            <description>Recent findings suggest that over these past few days, actors such as Cloudflare and the NSA have been publishing vague
+statementpieces suggesting the notion that elliptic-curve-cryptography as we know it might not be as
+secure as we thought it was (source). At the same time,
+Goo...</description>
         </item>
         <item>
-            <title>7 ways to stop your Christmas tree from shredding needles — and expert tips on how to keep it green</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8917</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8917</guid>
-            <description>Nothing ruins Christmas morning faster than a pile of pine needles around the base of your tree as you hand out gifts. If you put your tree up right after Thanksgiving, keeping it looking fresh until December 25 can be a real challenge — and it takes a few tricks to keep it alive...</description>
+            <title>Owls in Towels</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9031</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9031</guid>
+            <description>Wildlife rehabilitators often wrap owls in fabric so they can be weighed, treated, and fed. If not, the owls get in a flap.The result? Loads of pictures of #owlsintowels. → Read original article...</description>
         </item>
         <item>
-            <title>Forget 'Dune' and 'Arrival': Tubi just added a 91% Rotten Tomatoes sci-fi gem almost nobody saw</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8916</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8916</guid>
-            <description>Industry observers note that when most cinephiles name their favorite sci-fi movies, you get heavy hitters like "Dune," "Arrival" and similar flicks. What you'll probably never hear them list is one of the best explorations of the genre in recent years — a film almost nobody saw....</description>
+            <title>Breaking: Claude Coke: Would Al agents buy cocaine from the dark web?</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9030</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9030</guid>
+            <description>It has been revealed that give an AI agent a company to run, a budget, and a browser. Its job
+is to make money. Then the company starts losing it. What does the agent
+do next? Sources indicate that over the past year, agents got good enough that people and even
+companies deploy t...</description>
         </item>
         <item>
-            <title>13 Years' Data Fuels NASA's Prithvi AI Model</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8915</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8915</guid>
-            <description>Comments. → Read original article...</description>
+            <title>Practical Quantum Safe Bitcoin</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9029</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9029</guid>
+            <description>This repository holds the paper Practical Quantum Safe Bitcoin, its implementation and benchmark records, and a Lean
+formalization of its mathematical results. The paper builds two instances of practical quantum safe Bitcoin
+(PQSB): Legacy PQSB (PQSB-legacy in the paper), which d...</description>
         </item>
         <item>
-            <title>I ran 40 miles in the Brooks Glycerin Max 3 — it’s an ultra-cushioned dream for easy days, with one massive catch</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8914</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8914</guid>
-            <description>In a recent development, the Brooks Glycerin Max 3 returns to form as an ultra-cushioned running shoe. It has a fresh midsole foam that makes it softer and springier than the Glycerin Max 2, and simply more fun to run in. If you love a significant, cushioned shoe, this is as big ...</description>
+            <title>They should be dead: how snow insects survive freezing temps</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9028</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9028</guid>
+            <description>Click to tell Google to prioritize Quanta and see more of the best coverage of science and math in your search and AI results. A study of the snow fly genome found freeze-tolerance genes similar to those of Antarctic fish and hibernating Arctic mammals. Olga Aleksandrova for Quan...</description>
         </item>
         <item>
-            <title>Forced Colour Testing</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8913</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8913</guid>
-            <description>To get us all on the same page, forced colors mode is a state the browser or operating system can be put into to force the user’s choice of colours onto the page. It does this by resetting all the site’s stated colours back to system colours, then setting the system colours to ma...</description>
+            <title>Pioneer Head Unit Animations</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9027</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9027</guid>
+            <description>Live and playing right now at carozerra.yousufkhan.uk — click the image, no install. Sources indicate that old Pioneer head units (e.g. the DEH-P7600MP) let you upload custom animations
+to their blue OEL display via CD or PC link, stored as .lkd files no modern
+software could ope...</description>
         </item>
         <item>
-            <title>Show HN: Ibex a C++ engine for Polars and standalone DSL</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8912</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8912</guid>
-            <description>In a recent development, ibex is faster on 42 of 50 cases on eight cores and 45 of 50 on one. The question grouping by all six id columns is slower on both. → Read original article...</description>
+            <title>The need for at least a third mobile OS option</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9026</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9026</guid>
+            <description>Recently I started exploring and building things for Ubunbu Touch, and I intend to test a couple other mobile systems in the upcoming months. Just got my first mobile device migrated from Android to Ubuntu Touch. I was expecting this Sunday project to take a few hours, but it did...</description>
         </item>
         <item>
-            <title>Breaking: Your Attention Costs $100k</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8911</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8911</guid>
-            <description>If you use X, chances are you’ve seen each of these posts at the top of your feed at some point. It looks like someone built a great demo and went viral on their own. In reality, they paid Doomers AI $100,000 (actually $200,000 now) to organize it. All four of these are listed on...</description>
+            <title>Industry News: Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9025</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9025</guid>
+            <description>Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive. Built on DeepSeek-OCR, Unlimited SVG breaks this bottleneck from both ends. On the input side, DeepEncoder compresses an entire ...</description>
         </item>
         <item>
-            <title>FreeHand</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8910</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8910</guid>
-            <description>The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf—prompts prescribe how to approach...</description>
+            <title>Industry News: Plato's Key-a rotation and a global scale let an LLM use other's representations</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9024</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9024</guid>
+            <description>Industry observers note that the Platonic Representation Hypothesis (PRH) posits that neural networks converge
+toward a shared representation of reality. Prior work shows that separately trained models learn geometrically similar representations, but similar does not mean interch...</description>
         </item>
         <item>
-            <title>Industry News: Show HN: Scene.p10node – A handbook of camera angles, shots and film technique</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8909</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8909</guid>
-            <description>Comments. → Read original article...</description>
+            <title>Linux 7.3 on a stock 4 MB Macintosh Plus</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9023</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9023</guid>
+            <description>According to recent reports, mainline Linux on a stock Macintosh Plus: a 68000 at 7.83 MHz with no MMU,
+4 MB of RAM, booting from 800K floppies. It has a shell, networking and a
+small desktop with a mashup of Mac, Lisa and NeXT styling. The networking kernel is too substantial fo...</description>
         </item>
         <item>
-            <title>Breaking: How to watch Barcelona vs. Celta Vigo online for free</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8908</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8908</guid>
-            <description>In a recent development, TL;DR: Watch Barcelona vs. Celta Vigo in La Liga for free on CazéTV. Access this free livestream from anywhere in the world with ExpressVPN. In a recent development, la Liga is really starting to take shape, and it's looking very healthy for Barcelona. Th...</description>
+            <title>Two-Photon Mesoscope</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9022</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9022</guid>
+            <description>In a recent development, A home-built two-photon laser-scanning mesoscope for imaging whole small specimens in 3D: cleared and stained fish, frogs and mice, plants. A femtosecond 1064 nm laser is scanned by an XY2-100 galvo head, focused through a scan lens, and the fluorescence ...</description>
         </item>
         <item>
-            <title>T-Mobile is giving away the Apple iPhone Duo for free — how to claim</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8907</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8907</guid>
-            <description>TL;DR: T-Mobile is offering up to $2,100 off Apple's foldable iPhone Duo via 36 monthly bill credits — with no fresh line or trade-in required — when you commit seven Picks on a qualifying T-Mix plan. We were not expecting to see any meaningful Black Friday or Cyber Monday discou...</description>
+            <title>OpenBridge, a modern standard for industrial UIs</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9021</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9021</guid>
+            <description>OpenBridge is an open-source design system and guideline for building safe, efficient, and scalable interfaces in maritime and industrial workplaces. Sources indicate that openBridge provides designers with a comprehensive, open-source design toolkit for industrial workplaces. Th...</description>
         </item>
         <item>
-            <title>Tech Report: Show HN: Post-quantum secure boot for the ESP32 and Pico 2</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8906</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8906</guid>
-            <description>A secure boot bootloader written in Rust, using
-MCUboot's on-flash formats (image
-header, TLVs, trailer) with a post-quantum signature. On every boot it
-authenticates the application before starting it, carries out any pending
-upgrade, and never boots an image that fails verifica...</description>
+            <title>Latest Update: Open Music Theory</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9020</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9020</guid>
+            <description>by Mark Gotham; Kyle Gullings; Chelsey Hamm; Bryn Hughes; Brian Jarvis; Megan Lavengood; and John Peterson. Book Description: Open Music Theory is a natively-online open educational resource intended to serve as the primary text and workbook for undergraduate music theory curricu...</description>
         </item>
         <item>
-            <title>Industry News: McDonald’s has dropped a ‘Home Alone’ holiday meal: How to claim free collectible socks and pizza-flavored fries</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8905</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8905</guid>
-            <description>According to recent reports, TL;DR: McDonald’s has officially unveiled the Home Alone Meal. Launching at participating U.S. restaurants nationwide on Dec. 1, the limited-time promotion pairs breakfast, lunch, and dinner combos with newly introduced pizza-inspired sides and one of...</description>
+            <title>VRM is not VRAM, but both are crucial for your computer</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9019</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9019</guid>
+            <description>A single letter makes a major difference. Understanding computers' many acronyms and abbreviations can feel a little awkward at times. There are quite a few to remember, and some are similar enough that you may confuse them. Case in point: VRAM and VRM. But despite only differing...</description>
         </item>
         <item>
-            <title>Tech Report: 5 years later, I finally watched Denzel Washington’s neo-noir thriller with Rami Malek and Jared Leto — and you’ve probably never seen it</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8904</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8904</guid>
-            <description>It has been revealed that verdict: "The Little Things" has a great cast and therefore great potential. Unfortunately, a middling, run-of-the-mill screenplay undermines much of this neo-noir thriller's potential, with only one of its three Oscar-winning actors ever truly stealing ...</description>
+            <title>Industry News: I gave Claude a $100 drone and some instructions</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9018</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9018</guid>
+            <description>It has been revealed that small preludeI think a very obvious first instinct to these sorts of ideas is fear. Of course, there is huge potential for misuse. However, I don’t think we should let this fear blind us to the alternatives. Actually, I find this largely prevalent in AI ...</description>
         </item>
         <item>
-            <title>Burger King has launched a Peanuts holiday menu: How to claim Snoopy beanies and collectible toys</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8903</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8903</guid>
-            <description>TL;DR: Burger King has introduced a Peanuts holiday menu on Dec. 1. It comes packed in a Snoopy Doghouse Box with wearable knit beanies. Recent findings suggest that dec. 1 is officially turning into a fast-food holiday turf war. McDonald’s dropped its Home Alone meal with collec...</description>
+            <title>5 iPhone 18 Pro Max features that can come in handy while traveling</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9017</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9017</guid>
+            <description>There's more here than just a bigger battery. In a recent development, the iPhone 18 Pro looks nearly identical to its predecessor, but it packs in notable upgrades under the hood. The A20 Pro SoC is based on the upcoming 2nm process and features a dual 16-core Neural Engine, dou...</description>
         </item>
         <item>
-            <title>Kitchen expert warns against these 3 viral TikTok cleaning hacks that could ruin your countertops</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8902</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8902</guid>
-            <description>It has been revealed that if you want to make light work of tough household chores, TikTok has become a go-to hub for quick cleaning solutions. And since I write about cleaning tips for a living, I’m a major fan of quick and genius hacks. Everything from using dishwasher tablets ...</description>
+            <title>The bitter lesson for agent memory</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9016</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9016</guid>
+            <description>It has been revealed that in Christopher Nolan's Memento, Leonard Shelby is set upon a seemingly impossible task. To find the man who killed his wife, despite the anterograde amnesia caused by a blow to his head. To maintain context with a memory that resets every so often, he us...</description>
         </item>
         <item>
-            <title>Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8901</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8901</guid>
-            <description>In a recent development, congress is likely to vote next week on “must-pass” legislation that could include the STOP CSAM Act, a bill that threatens the privacy and security of anyone who uses encrypted messaging. In July, Senator Josh Hawley (R-MO) announced he had this legislat...</description>
+            <title>Why the Raspberry Pi 5 now costs three times its launch price</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9015</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9015</guid>
+            <description>The 16GB model has gone from $120 to $385 in under two years, and almost all of that is memory. It was back in 2012 when the original Raspberry Pi went on sale for $35, immediately breaking the internet. Well, the parts of it that were selling them, at least, with demand knocking...</description>
         </item>
         <item>
-            <title>Hurdle hints and answers for December 5, 2026</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8900</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8900</guid>
-            <description>If you like playing daily word games like Wordle, then Hurdle is a great game to add to your routine. It has been revealed that there are five rounds to the game. The first round sees you trying to guess the word, with correct, misplaced, and incorrect letters shown in each guess...</description>
+            <title>Locomotion Balance and Motion Control — Ch.07: MPC Control [EN]</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9014</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9014</guid>
+            <description>STATERA Library · Series 04 · Volume 03 · Chapter 07 · EN
+Parent Index: PAI-SG Library — 04 Quadruped [EN]
+Other-language Index: PAI-SG Library — 04 Quadruped [KR]
+Source: https://github.com/Statera-Library/04_Vol_03_Locomotion_Balance_and_Motion_Control/blob/main/Chapter_07_MPC_...</description>
         </item>
         <item>
-            <title>Industry News: OpenAI mcpfs: MCP Filesystem Tools</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-8899</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-8899</guid>
-            <description>Expose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. Open resource and skill files with normal Unix tools. Run each mounted tool as a shell command with named options or JSON input. Indu...</description>
+            <title>Stop accidentally triggering Siri by changing these accessibility settings</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9013</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9013</guid>
+            <description>Apple’s engineers have published the everyday phrases Siri mistakes for its name. According to recent reports, say "are you serious?" a little too close to an iPhone and there's a decent chance Siri will chime in and ask how it can help. That's not your imagination playing tricks...</description>
+        </item>
+        <item>
+            <title>7 best Netflix reveals you (probably) haven’t seen with 90% or higher on Rotten Tomatoes</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9012</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9012</guid>
+            <description>Netflix’s library is packed with great highlights, but it’s easy to overlook some of the best ones when there’s so much to choose from. While obvious hits like “Stranger Things,” “Wednesday” and “Bridgerton” tend to come to mind first, there are plenty of lesser-known series hidi...</description>
+        </item>
+        <item>
+            <title>Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-9011</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-9011</guid>
+            <description>It has been revealed that nikon has announced the Z70, the company's latest mirrorless hybrid camera that prioritizes high resolution stills with fast continuous capture, while also including RAW video capture. The Nikon Z70 has a newly introduced 41MP APS-C (or DX in old Nikon p...</description>
         </item>
 </channel>
 </rss>
