@@ -4,201 +4,192 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/artikelsemua54/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 07:35:49 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:55:38 -0000</lastBuildDate>
     
         <item>
-            <title>Tech Report: Rust Needs to Decentralize</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12159</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12159</guid>
-            <description>This post is part 4/4 of What should Rust do about AI reimplementations?. And always, he fought the temptation to choose a clear, safe course, warning 'That path leads ever down into stagnation.'. The easier it is to fork the software, the more difficult it is to fork the communi...</description>
+            <title>Latest Update: Programmable Flow Protection: Filtering custom UDP traffic with verified C</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12591</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12591</guid>
+            <description>Generic DDoS protection works well for protocols it understands. Think about HTTP traffic: DDoS protection can access the full context of the application, such as headers and body, and fingerprint a surge in spurious traffic and block it. But when an application uses a custom pro...</description>
         </item>
         <item>
-            <title>MIT CADR Lisp Machine Emulator in the Browser</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12158</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12158</guid>
-            <description>The CADR was the Lisp Machine built at the MIT AI Lab in the late 1970s and 1980s: a microprogrammed
-      computer whose whole operating system, editor, window system and network software were written in Lisp. Its microcode implements a 16-bit macroinstruction set and everything...</description>
+            <title>Go talks catalog: Explore Go conference talks</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12590</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12590</guid>
+            <description>It has been revealed that discover talks from Go conferences around the world. Browse the latest talks,
+    explore topics and speakers, or find a specific talk that interests you. 2026 2025 2024 2023 2022 2018 2017 2015 2013 2012 2011 2010. Eliott Bouhana, Romain Marcadier · per...</description>
         </item>
         <item>
-            <title>Bild AI (YC W25) Is a Founding Product Engineer</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12157</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12157</guid>
+            <title>Brazil's Nubank will provide an MCP server for AI agents</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12589</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12589</guid>
+            <description>Seus maiores gastos foram com mercado e restaurantes. → Read original article...</description>
+        </item>
+        <item>
+            <title>Industry News: NIH director says "Havana syndrome" research was manipulated, unethical</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12588</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12588</guid>
+            <description>A federal study into the so-called “Havana syndrome” was manipulated by parts of the US intelligence community to cast doubt on the cases and downplay their severity, according to Jay Bhattacharya, current director of the National Institutes of Health. According to recent reports...</description>
+        </item>
+        <item>
+            <title>LLM Memory Calculator</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12587</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12587</guid>
+            <description>Estimate inference memory or find the highest-scoring models for your GPU. Enable JavaScript to use the calculator. The formulas and assumptions below are available without JavaScript. Keep the tables in CPU RAM or on disk if your inference software supports it. Count prompt and ...</description>
+        </item>
+        <item>
+            <title>Service Degradation on Microsoft 365</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12586</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12586</guid>
             <description>Comments. → Read original article...</description>
         </item>
         <item>
-            <title>Industry News: An OS inside one CUDA graph, 0.00 CPU cores, 0.008 ms 256-way CoW repo forks</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12156</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12156</guid>
-            <description>A secure and fast computer for your AI-generated code. The model, the agent and its sandbox share one GPU, so the code never has to leave it. How it works ·
-  What you can build ·
-  Quick start ·
-  Use with Claude Code or Cursor ·
-  Benchmarks. Every computer you have used puts t...</description>
-        </item>
-        <item>
-            <title>Deterministic BitTorrent Infohashes for Open-Weight Models</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12155</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12155</guid>
+            <title>Breaking: US cybersecurity firm Kryptos Logic provided code which powered Predator spyware</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12585</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12585</guid>
             <description>Comments. → Read original article...</description>
         </item>
         <item>
-            <title>Opus and Sonnet keep breaking written rules in skills</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12154</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12154</guid>
-            <description>If your coding agent runs a frontier model, uninstall Superpowers or other skills and keep only the checks that test the result. According to recent reports, randal Olson ran 42 real complications through Codex with three models, each with and without the plugin. Thirty came from...</description>
+            <title>Breaking: Verification of the Alpöge–Anonymous–Claude Lean Proofs</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12584</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12584</guid>
+            <description>Independent checks of the 15 Lean projects received on 12 December 2026, against the 41 statements published on 7 December (statements_only.tar.gz). Recent findings suggest that andrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-14 16:28 UTC. All chec...</description>
         </item>
         <item>
-            <title>Tech Report: AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12153</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12153</guid>
+            <title>Haiku Activity and Contract Report, November 2026</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12583</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12583</guid>
+            <description>This report covers hrev60317 through hrev60523.There was a Haiku coding sprint in Poland the first week of November; you can read all about it in PulkoMandy’s report. Since there’s no need to be redundant, this report omits most of the changes that were done at the coding sprint:...</description>
+        </item>
+        <item>
+            <title>Adobe just gave Meta’s Muse a useful new set of skills</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12582</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12582</guid>
+            <description>Adobe today announced a new connector for Meta’s Muse personal AI agent, bringing tools from Photoshop, Lightroom, Adobe Express, and Acrobat into conversations. In a recent development, adobe for Muse is available in the U.S. starting today. The integration lets customers edit p...</description>
+        </item>
+        <item>
+            <title>Latest Update: Samsung’s Privacy Display could get 40% brighter on the Galaxy S27 Ultra</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12581</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12581</guid>
+            <description>Recent findings suggest that affiliate links on Android Authority may earn us a commission. Learn more. Get more Android Authority in Google. Sources indicate that the Galaxy S26 Ultra’s Privacy Display remains one of its most fascinating features. However, while the tech priorit...</description>
+        </item>
+        <item>
+            <title>Wait till AI turns its attention to papers in the humanities and social sciences</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12580</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12580</guid>
             <description>Comments. → Read original article...</description>
         </item>
         <item>
-            <title>Serial Diners Official Rules</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12152</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12152</guid>
-            <description>THE RULES:
-1)
-We meet every Friday at the designated restaurant at 6:00 p.m. (see
-agenda). Latecomers are, of course,
-welcome, and often numerous. If you're particularly late, you may want
-to telephone the restaurant and ask about the large, out-of-place,
-possibly rowdy, and prob...</description>
+            <title>Tech Report: CarPlay gets better in iOS 27.3 with convenient upcoming upgrade</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12579</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12579</guid>
+            <description>CarPlay in iOS 27.3 benefits from a major expansion of Siri’s capabilities for popular Apple apps, here’s what’s new. iOS 27.3 is almost here, packed with new features for iPhone and an especially notable expansion of Siri’s capabilities. Siri AI gets three main upgrades in iOS 2...</description>
         </item>
         <item>
-            <title>I turned my hometown into a 144 km² open world by talking to an old Echo Dot</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12151</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12151</guid>
-            <description>Meta spent $80 billion on the metaverse and people hate it. I spent $100 on Codex making one for my hometown from my couch. By the end of the first week, it felt like half the town had played it. Recent findings suggest that I come from Kudowa-Zdrój, a small spa town in Poland, r...</description>
+            <title>Industry News: Now Playing could soon backup your song history, making it easier to switch phones</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12578</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12578</guid>
+            <description>Sources indicate that affiliate links on Android Authority may earn us a commission. Learn more. Get more Android Authority in Google. Google seems to have some pretty big upgrades planned for Pixel’s Now Playing app. Earlier today, we reported on a fresh Deep Dive feature that c...</description>
         </item>
         <item>
-            <title>The Tiny Chip That Powers Montreal Subway Tickets (2024)</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12150</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12150</guid>
-            <description>To use the Montreal subway (the Métro), you tap a paper ticket against the turnstile and it opens. The ticket works through a system called NFC, but what's happening internally? How does the ticket work without a battery? How does it communicate with the turnstile? And how can it...</description>
+            <title>Latest Update: 9to5Mac Daily: December 10, 2026 – iPhone 20 Pro rumors, more</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12577</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12577</guid>
+            <description>Recent findings suggest that listen to a recap of the top stories of the day from 9to5Mac. 9to5Mac Daily is available on iTunes and Apple’s Podcasts app, Stitcher, TuneIn, Google Play, or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaz...</description>
         </item>
         <item>
-            <title>Be sure to clean up your SPF records when moving hosts</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12149</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12149</guid>
-            <description>Got an email today from a real organization, however the email wasn’t real. Recent findings suggest that they had previously been on a hosting platform that also let them send email. Let’s say the platform was example.com. So they had added an SPF record that stated something lik...</description>
+            <title>Galaxy S27 Pro leak reveals how far its cameras could stick out</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12576</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12576</guid>
+            <description>Affiliate links on Android Authority may earn us a commission. Learn more. Get more Android Authority in Google. If you’ve ever tried replying to a text with your phone lying flat on a desk, chances are you’ve had to enlist a second finger to keep the darn thing from rocking back...</description>
         </item>
         <item>
-            <title>Tech Report: Ask HN: Best podcasts of 2026?</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12148</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12148</guid>
-            <description>In a recent development, I have heard podcasts ask for reviews. (I think it was a long time ago I last heard it though.) But I don't use Apple products so that hasn't been an option for me. It looks like AntennaPod uses the search from Apple Podcasts primarily, FYYD (?) and also ...</description>
+            <title>Industry News: Apple ramps up iPhone Duo marketing as in-store stock arrives</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12575</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12575</guid>
+            <description>Apple has published the iPhone Duo ad from the September event, touting the device as having the largest iPhone display ever. It has been revealed that the video, which features the song “Taxi” by Michigander, was featured at the end of the iPhone Duo event two months ago. Howeve...</description>
         </item>
         <item>
-            <title>Android Auto's new redesign is available in a limited beta</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12147</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12147</guid>
-            <description>Sources indicate that back in May this year, Google showed a teaser for a major UI overhaul of Android Auto, dubbed by some Cielo (although we can't say for sure that name will officially stick). Well, eager users can technically now test the pretty new UX if they want to and mee...</description>
+            <title>Tech Report: Gemini Live now lets you type and talk in the same chat</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12574</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12574</guid>
+            <description>Industry observers note that affiliate links on Android Authority may earn us a commission. Learn more. Get more Android Authority in Google. According to recent reports, if you too are starting to lose count of Gemini redesigns this year, we don’t blame you. Around I/O 2026, Goo...</description>
         </item>
         <item>
-            <title>Industry News: A guide through civil court for people who show up alone</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12146</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12146</guid>
-            <description>In a recent development, the Litigant Portal helps people without a lawyer understand their civil case, prepare what the court needs, and stay on top of what comes next. Each portal carries a partner court’s name, and the court’s own experts provide its content. The Litigant Port...</description>
+            <title>How I’m preparing my Android Auto setup for a 2,500-mile road trip</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12573</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12573</guid>
+            <description>Industry observers note that affiliate links on Android Authority may earn us a commission. Learn more. Get more Android Authority in Google. I’m nothing if not an obsessive planner. I do enjoy fussing over the minute details, especially when a project gets complicated. This holi...</description>
         </item>
         <item>
-            <title>Tech Report: First steps on a fresh server</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12145</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12145</guid>
-            <description>According to recent reports, over the last decade I’ve been playing with dozens of servers from
-multiple providers. These are the steps I’ve been perfecting to get up
-to speed fast and feel right at home on a upcoming machine. Wrote it down
-here mostly as a personal reference, bu...</description>
+            <title>Permission received from Arm to keep running this site</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12572</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12572</guid>
+            <description>According to recent reports, update: This site is here to stay! :)
+
+      Thanks to the massive community response to the takedown notice, I was
+      able to get in touch with the right people at Arm and get permission to
+      keep running this site. Thank you all for your supp...</description>
         </item>
         <item>
-            <title>Breaking: The Ultrahuman Ring Pro is 22% off with our special discount code</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12144</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12144</guid>
-            <description>In a recent development, yesterday, we told you about a big discount for the Ultrahuman Ring Air – now we have a similar offer for the newly introduced Ultrahuman Ring Pro to share. You can buy the ring from ultrahuman.com and use code GSMPRO to get a 22% discount for all colors....</description>
+            <title>Latest Update: Apple releases HomeView 27.3 update with these newly introduced features</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12571</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12571</guid>
+            <description>Apple today released HomeView Software 27.3. The upgrade adds an all-latest Soundscapes app, support for third-party AI apps, and more for Apple’s smart home display. There are also a ton of bug fixes for Siri included in the update. Here’s everything you need to know. 9to5Mac is...</description>
         </item>
         <item>
-            <title>Native macOS on OnePlus Pad 2 Pro</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12143</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12143</guid>
-            <description>Comments. → Read original article...</description>
+            <title>Show HN: Polyhedron nets, rearrange and fold in SVG+JS</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12570</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12570</guid>
+            <description>Sources indicate that drag and drop a polygon onto a dashed spot. Point at an edge to see what it glues to. → Read original article...</description>
         </item>
         <item>
-            <title>An Interactive HDD Simulator</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12142</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12142</guid>
-            <description>It has been revealed that enable JavaScript to run the simulator. You can still read about the model and its sources below. Industry observers note that an interactive cutaway of a simulated 10-platter hard drive. It never touches your own files. Layers overlap in the Top view. I...</description>
+            <title>Claude Duet drops waitlist, expands to more than 150 countries</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12569</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12569</guid>
+            <description>As we covered when Claude Duet launched in research preview in October, the service works across connected apps and keeps working after you step away. Duet runs on its own computer in the cloud, so your iPhone or Mac doesn’t need to stay on for it to keep working through the task...</description>
         </item>
         <item>
-            <title>Photographic VR at 30 FPS on a 90 MHz Pentium in 1994</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12141</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12141</guid>
-            <description>In 1990, US Army Major Voorhees at NASA Ames demonstrated me a GE Compuscene 4 flight simulator and said texture mapping was why flight simulators would always produce more realistic images than personal computers. My company, Sense8, was developing virtual reality software, and ...</description>
+            <title>Google is weighing automatic theme switching for Android Auto, and most readers want it</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12568</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12568</guid>
+            <description>Affiliate links on Android Authority may earn us a commission. Learn more. Get more Android Authority in Google. According to recent reports, earlier this month, we enabled the new Android Auto UI that has been teased since I/O 2026. While this enhancement introduces more Materia...</description>
         </item>
         <item>
-            <title>Breaking: How to watch Chiefs vs Bengals in the U.S. — stream for FREE</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12140</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12140</guid>
-            <description>According to recent reports, it isn't just that the Chiefs and Bengals are both legitimate Super Bowl contenders — it's that the five previous encounters between Patrick Mahomes and Joe Burrow all turned into wire-to-wire thrillers. Cincinnati won three of them, but Kansas City i...</description>
+            <title>I cut GTA Online loading times by 70% (2021)</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12567</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12567</guid>
+            <description>Industry observers note that GTA Online. Infamous for its slow loading times. Having picked up the game again to finish some of the newer heists I was shocked (/s) to discover that it still loads just as slow as the day it was released 7 years ago. It was time. Time to get to the...</description>
         </item>
         <item>
-            <title>3 upcoming feel-good movies on Hulu to chase away the Sunday scaries — including a tender comedy-drama with 96% on Rotten Tomatoes</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12139</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12139</guid>
-            <description>Sources indicate that the weekend is winding down, and my anxiety is winding up as I stare down another Monday. I've got a million house projects I didn't get to, but an easy night on the couch sounds like the perfect panacea to my Sunday scaries. Hulu's making that easy, with pl...</description>
+            <title>Breaking: HomeView adds ChatGPT, Claude, Gemini apps with upcoming update</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12566</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12566</guid>
+            <description>HomeView 27.3 released today as a new software enhancement, and it introduces third-party AI chatbots to the HomeView including apps for ChatGPT, Claude, Gemini, and more. Here are the details. Sources indicate that apple’s HomeView has a unique system for supporting third-party ...</description>
         </item>
         <item>
-            <title>Here's how Samsung One UI 9.5's WhatsApp voice call recording feature works</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12138</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12138</guid>
-            <description>In a recent development, last month, we learned that One UI 9.5 could allow Samsung smartphone owners to record voice calls in third-party VoIP apps such as WhatsApp and Telegram. Samsung has already rolled out two One UI 9.5 beta builds for the Galaxy S26 series, but neither ena...</description>
+            <title>Samsung’s mysterious ‘Z Flex’ trademark could point to its first rollable Galaxy phone</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12565</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12565</guid>
+            <description>Affiliate links on Android Authority may earn us a commission. Learn more. Get more Android Authority in Google. Samsung has given us phones that flip, fold, and even fold twice. And if recent leaks are any indication, the manufacturer’s next party trick could be a smartphone tha...</description>
         </item>
         <item>
-            <title>Industry News: Instagram, WhatsApp, Muse, and other Meta products down</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12137</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12137</guid>
-            <description>Comments. → Read original article...</description>
+            <title>Google is building a way to run Android apps on a Mac without an emulator, and you can try it now</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12564</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12564</guid>
+            <description>Affiliate links on Android Authority may earn us a commission. Learn more. Get more Android Authority in Google. Google is building a tool that runs Android apps on a Mac or Linux PC without the overhead of Android emulators. Called “apksim” (or “droidsim”), this newly introduced...</description>
         </item>
         <item>
-            <title>What to watch Sunday: All the latest shows and movies just added to HBO Max, Prime Video and more — including a campy period romp that's just getting good (Dec. 13)</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12136</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12136</guid>
-            <description>In a recent development, when it comes to deciding what to watch, it can get overwhelming sifting through the best streaming services. So I've compiled a TV guide on what to watch tonight. Industry observers note that I've gone through everything from HBO Max, Prime Video, MGM+, ...</description>
+            <title>Latest Soundscapes app now available with HomeView 27.3</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12563</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12563</guid>
+            <description>Sources indicate that today Apple released a upcoming HomeView 27.3 software revision, which adds support for third-party AI apps and also introduces a new Soundscapes app. Here’s what it does. Apple’s HomeView got its first brand new app today in the 27.3 software update: Sounds...</description>
         </item>
         <item>
-            <title>Ancient DNA shows no sign of modern dog breeds until the Middle Ages</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12135</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12135</guid>
-            <description>Industry observers note that most dog breeds we know today were formalized in the 19th century, first in Britain and then across Europe. Kennel clubs started demanding that dogs not only do a job, but also look the part. A deer-hunting dog suddenly had to be a certain height, hav...</description>
-        </item>
-        <item>
-            <title>How to watch 'The Price is Right at Night: Live Holiday Special' online for free — stream from anywhere</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12134</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12134</guid>
-            <description>"The Price is Right at Night: Live Holiday Special" will mark the first time in the show's 54-year history that the show has been broadcast live. Read on, and we'll show you how to watch "The Price is Right at Night: Live Holiday Special" online from anywhere in the world using a...</description>
-        </item>
-        <item>
-            <title>Industry News: The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12133</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12133</guid>
-            <description>Seems like we’re all under surveillance in 2026, which makes me all the more eager to boost my own situational awareness wherever I can. Radar detectors help, but they only work when you’re in the sights of specific tracking tools. This new Android app, called SØPHIA, looks like ...</description>
-        </item>
-        <item>
-            <title>Tech Report: Stop the sleigh —I've found 36 stocking stuffers on Amazon Australia that everyone will love</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12132</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12132</guid>
-            <description>Christmas is just over a week away, and if you're still scratching your head on what to put in your loved one's stockings this year, I've got you sorted. Now, let's get one thing straight — stocking stuffers don't typically replace traditional gifts. Rather, they are small, somet...</description>
-        </item>
-        <item>
-            <title>Google’s Android app ultimatum: Everything changes in 2027 (or else)</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12131</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12131</guid>
-            <description>Google's tightening the reins on Android apps. Starting in 2027, every app needs to support foldables and big screens, or there's going to be trouble. Here's what the upcoming rules mean for developers and what it could mean for your phone. Read more about Google's foldable app m...</description>
-        </item>
-        <item>
-            <title>Phones of the year poll results: here are your favorite flagship, foldable and compact phones of 2026</title>
-            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12130</link>
-            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12130</guid>
-            <description>In a recent development, you voted for the best phones of 2026 and the results are in. In total, the polls collected 7,832 votes. There were upsets in two out of the three categories – flagship, foldable and compact – as two models surged in popularity after round 1. Without furt...</description>
+            <title>Tech Report: What are ChatGPT Dots, and how do you actually use them?</title>
+            <link>https://railfansday.github.io/artikelsemua54/index.html#artikel-12562</link>
+            <guid>https://railfansday.github.io/artikelsemua54/index.html#artikel-12562</guid>
+            <description>In a recent development, affiliate links on Android Authority may earn us a commission. Learn more. Get more Android Authority in Google. We’ve been seeing a flurry of agents inside your regular AI chat apps. Google’s own Gemini Minis came recently on the heels of ChatGPT Dots, w...</description>
         </item>
 </channel>
 </rss>
